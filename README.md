@@ -4,11 +4,6 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 
 
 
-
-![Streak](https://streak-stats.demolab.com/?user=PatrickA22&theme=dark) 
-
-Programming Languagues:
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
