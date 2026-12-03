@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi, I'm Patrick
 
+![GitHub Stats](https://ghstats.dev)
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
