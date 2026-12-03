@@ -1,6 +1,7 @@
 ## Hi, I'm Patrick
 
-![Streak](https://streak-stats.demolab.com/?user=PatrickA22&theme=dark)
+![Streak](https://streak-stats.demolab.com/?user=PatrickA22&theme=dark) 
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
