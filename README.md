@@ -1,6 +1,6 @@
 ## Hi, I'm Patrick
 
-![GitHub Stats](https://ghstats.dev)
+![Patrick's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PatrickA22&show_icons=true&theme=dark)
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
