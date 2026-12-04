@@ -1,6 +1,6 @@
 ## Hi, I'm Patrick
 
-I'm currently studying a Bsc(Hons) in Computer Game Applications Development in Abertay University in Dundee. I'm intreasted in software development and building games mostly in C++. I have sophisticated experience with Unity & Unreal Engine in which I'm contuning to learn and master throughout my time in University.
+I'm currently studying a Bsc(Hons) in Computer Game Applications Development in Abertay University in Dundee. I'm intreasted in software development and building games mostly in C++. I have a foundational experience with Unity & Unreal Engine in which I'm contuning to learn and master throughout my time in University. I've used Git for version control on collaborative Unity 2D game projects, working with a team in C#.
 
 ### Languages & Tools
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -11,6 +11,14 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 ### Game Engines
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
+
+### Favourite Games
+- Cyberpunk 2077
+- Monster Hunter Wilds
+- Valorant
+
+## Contact
+Personal email: andristpatrick22@gmail.com
 
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
