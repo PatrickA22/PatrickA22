@@ -18,7 +18,7 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 - Valorant
 
 ## Contact
-Personal email: andristpatrick22@gmail.com
+Personal Email: andristpatrick22@gmail.com
 
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
