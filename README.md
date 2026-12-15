@@ -21,7 +21,8 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 Personal Email: andristpatrick22@gmail.com
 
 ## Nationality
-<img src="https://flagcdn.com" width="32" alt="Thailand"> <img src="https://flagcdn.com" width="32" alt="Switzerland">
+![Thailand](https://flagcdn.com) ![Switzerland](https://flagcdn.com)
+
 
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
