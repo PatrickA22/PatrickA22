@@ -1,6 +1,6 @@
 ## Hi, I'm Patrick
 
-I'm currently studying a Bsc(Hons) in Computer Game Applications Development in Abertay University in Dundee. I'm intreasted in software development and building games mostly in C++. I have a foundational experience with Unity & Unreal Engine in which I'm contuning to learn and master throughout my time in University. I've used Git for version control on collaborative Unity 2D game projects, working with a team in C#.
+I'm currently studying a Bsc(Hons) in Computer Game Applications Development in Abertay University in Dundee. I'm intreasted in software development and building games mostly in C++. I have a foundational experience with Unity & Unreal Engine in which I'm contuning to learn and master throughout my time in University. I've used Git for version control on collaborative Unity 2D game projects, working with a team in C#. I'm a native English speaker and have a working profiency in Thai.
 
 ### Languages & Tools
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -20,8 +20,8 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 ## Contact
 Personal Email: andristpatrick22@gmail.com
 
-## Nationality
-![Thailand](https://flagcdn.com) ![Switzerland](https://flagcdn.com)
+## Nationality 
+Switzerland & Thailand
 
 
 <!--
