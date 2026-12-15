@@ -20,7 +20,7 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 ## Contact
 Personal Email: andristpatrick22@gmail.com
 
-##Nationality
+## Nationality
 TH CH
 
 <!--
