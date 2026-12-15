@@ -20,6 +20,9 @@ I'm currently studying a Bsc(Hons) in Computer Game Applications Development in 
 ## Contact
 Personal Email: andristpatrick22@gmail.com
 
+##Nationality
+🇹🇭 🇨🇭
+
 <!--
 **PatrickA22/PatrickA22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
